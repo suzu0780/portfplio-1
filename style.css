@@ -1,0 +1,49 @@
+html{
+    scroll-behavior: smooth;
+}
+#top {
+background-image: url(top.jpg);
+    background-size: 650px;
+}
+
+#works {
+    background-color: blue;
+}
+
+#contact {
+    background-color: blueviolet;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+section {
+    width: 100vw;
+    height: 100vh;
+}
+ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+a{
+    text-decoration: none;
+    color: black;
+    padding: 20px;
+}
+
+a:hover{
+    color: blue;
+    background-color: green;
+}
+
+.photo{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}   
+
+.photoBox{
+    display:flex;
+    flex-wrap: wrap;
+}
